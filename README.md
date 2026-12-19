@@ -46,4 +46,4 @@ barbershop/
 
 ## Автор
 Даша, студентка колледжа (специальность «Программист»).
-GitHub: https://github.com/ТВОЙ_НИК_GITHUB
+GitHub: https://github.com/dariaklimenko00
