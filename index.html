@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="barbershop.css">
+    <title>Барбершоп</title>
+</head>
+<body>
+    <header>
+        <h1>Добро пожаловать на сайт барбершопа</h1>
+        <h2>Оформите запись</h2>
+    </header>
+    <main>
+        <section class="my_table">
+            <table class="table1">
+                <thead>
+                    <tr>
+                        <th>Имя клиента</th>
+                        <th>Услуга</th>
+                        <th>Количество человек</th>
+                        <th>Время записи</th>
+                        <th>Номер телефона</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+        <section class="my_form">
+            <section class="form">
+                <input type="text" id="name" placeholder="Введите свое имя">
+                <select id="variety">
+                    <option selected disabled>Выберите услугу</option>
+                    <option>Мужская стрижка</option>
+                    <option>Моделирование бороды</option>
+                    <option>Комплекс</option>
+                    <option>Детская стрижка</option>
+                </select>
+                <input type="number" id="quantity" placeholder="Введите количество человек" min="1">
+                <label for="visit">Выберите время визита:</label>
+                <input type="time" id="visit">
+                <label for="telephone_number">Введите номер телефона:</label>
+                <input type="tel" id="telephone_number" maxlength="12"
+                        value="+7" minlength="12" oninput="this.value='+7'+this.value.slice(2).replace(/\D/g,'')">
+                <button class="my_btn" onclick="newOrder()">Отправить заказ</button>
+                <button class="my_btn clear_btn" onclick="clearOrders()">Очистить таблицу</button>
+            </section>
+        </section>
+    </main>
+    <footer>Все права защищены</footer>
+    <script src="barbershop.js"></script>
+</body>
+</html>
